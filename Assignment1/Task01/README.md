@@ -51,6 +51,7 @@ Using one general-purpose OS may require unnecessary memory on smaller devices.
 Administration effort:
 
 Using one OS may make updates and maintenance easier. However, the same configuration may not suit every device. Separate OS configurations require more administration but provide better performance and safety.
+
 6. Conclusion
 Every part of the metro system has different operating system requirements. Train control needs a real-time and highly reliable OS, while servers need high processing capacity and handheld devices need battery efficiency. Therefore, using suitable operating systems for different environments is safer and more efficient than using one general-purpose OS everywhere.
 

@@ -7,9 +7,9 @@
 
 ## Compiler Details
 - **Compiler:** GCC
-- **GCC Version:** To be updated
-- **Linux Distribution:** To be updated
-- **Linux Version:** To be updated
+- **GCC Version:** 15.2.0
+- **Linux Distribution:** Ubuntu
+- **Linux Version:** 26.04.1 LTS
 
 ## Compilation Command
 

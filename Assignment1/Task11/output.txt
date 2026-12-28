@@ -1,0 +1,32 @@
+
+TASK 11 – RECOMMENDED OPERATING-SYSTEM PLAN
+
+1. Train control unit: Hard Real-Time OS with microkernel structure.
+2. Platform displays: Embedded OS.
+3. Ticket kiosks: Embedded Linux.
+4. Staff handheld devices: Android.
+5. Control-room server: Linux Server.
+6. CCTV analytics server: Linux.
+7. Inter-line communication: Distributed OS concepts.
+
+SERVICES AND PROTECTION:
+- Process management and memory protection.
+- Interrupt-based I/O for train control.
+- Touchscreen I/O for kiosks and displays.
+- Authentication and secure communication.
+- Backup and failover for servers.
+
+LIMITATIONS AND RISKS:
+- Hardware and network failures.
+- Cybersecurity threats.
+- Faulty software updates.
+- Different OS maintenance requirements.
+
+FIVE-LINE NETWORK:
+The plan supports five metro lines using independent train-control systems, central monitoring and distributed communication.
+
+ALTERNATIVE CONCEPT:
+Using one RTOS family for embedded devices simplifies administration of 130 trains. Lightweight configurations reduce memory usage on smaller devices. Faulty updates can affect all devices, so updates must be tested and deployed gradually.
+
+CONCLUSION:
+A combination of suitable operating systems provides safety, reliability, security and scalability for the five-line metro network.

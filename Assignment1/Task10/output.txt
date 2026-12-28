@@ -1,0 +1,52 @@
+
+TASK 10 – EXPERIMENT OUTPUTS
+
+1. Buffer Size: 64 bytes
+Number of lines: 1000
+read() calls: 63
+Total system calls: 99
+Total time: 0.007303 seconds
+
+2. Buffer Size: 1024 bytes
+Number of lines: 1000
+read() calls: 6
+Total system calls: 42
+Total time: 0.005319 seconds
+
+3. Buffer Size: 4096 bytes
+Number of lines: 1000
+read() calls: 3
+Total system calls: 39
+Total time: 0.001466 seconds
+
+4. Small File Test
+Number of lines: 100
+read() calls: 3
+Total system calls: 39
+Total time: 0.002756 seconds
+
+5. Large File Test
+Number of lines: 10000
+read() calls: 50
+Total system calls: 86
+Total time: 0.006383 seconds
+
+6. getpid() and Normal Function
+getpid() loop CPU time: 0.232883 seconds
+Normal function loop CPU time: 0.002922 seconds
+
+Time command:
+Real: 0.244 seconds
+User: 0.078 seconds
+System: 0.166 seconds
+
+7. Process Creation
+Processes created: 1000
+CPU time: 0.331203 seconds
+Real time: 0.515 seconds
+User time: 0.055 seconds
+System time: 0.345 seconds
+
+RESULT:
+The experiment successfully measured system call performance, buffer size effects, function execution time and process creation time.
+

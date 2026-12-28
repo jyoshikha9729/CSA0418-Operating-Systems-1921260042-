@@ -1,0 +1,26 @@
+TASK 07 – LINUX PRACTICAL OUTPUT
+
+1. dmesg | head -30
+
+Linux version 6.18.58.1-microsoft-standard-WSL2
+Hypervisor detected: Microsoft Hyper-V
+
+2. systemd-analyze
+
+Startup finished in 3.842s (userspace)
+graphical.target reached after 3.840s in userspace.
+
+3. systemd-analyze blame
+
+2.280s landscape-client.service
+1.641s dev-sdb.device
+1.628s dev-sdd.device
+1.203s snapd.seeded.service
+923ms networkd-dispatcher.service
+762ms snapd.service
+602ms chrony.service
+
+4. ps -p 1 -o pid,comm,args
+
+PID COMMAND COMMAND
+1 systemd /sbin/init
